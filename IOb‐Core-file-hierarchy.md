@@ -1,0 +1,1 @@
+This page describes the file hierarchy for a single IOb-Core
