@@ -1,1 +1,1 @@
-This page describes the file hierarchy for a single IOb-Core
+This page describes the file hierarchy of the setup directory for a single IOb-Core
