@@ -1,0 +1,1 @@
+Describe the 'py2hwsw' script, how to use it, and input file types.
